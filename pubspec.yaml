@@ -1,0 +1,67 @@
+name: awwab
+description: أوّاب - تطبيق إسلامي بسيط لكل مسلم
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+# ملاحظة: الإصدارات هنا نقطة بداية. بعد أول `flutter pub get` شغّل:
+#   flutter pub upgrade --major-versions
+# وراجع آخر إصدار لكل باكدج على pub.dev.
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # --- State management / MVC (GetX) ---
+  get: ^4.7.3
+  get_storage: ^2.1.1
+
+  # --- القرآن (مصحف + تفسير + صوت + بحث + علامات) ---
+  quran_library: ^5.0.1
+
+  # --- Network / Backend ---
+  http: ^1.2.2
+  supabase_flutter: ^2.8.0
+
+  # --- قاعدة بيانات محلية (للكتب الكبيرة مثل البخاري لاحقاً) ---
+  sqflite: ^2.4.1
+  path: ^1.9.0
+
+  # --- مواعيد الصلاة / الموقع / القبلة ---
+  adhan_dart: ^2.0.0
+  geolocator: ^13.0.2
+  geocoding: ^3.0.0
+  flutter_compass: ^0.8.1
+  permission_handler: ^11.3.1
+
+  # --- الإشعارات (الأذان / التذكير) ---
+  flutter_local_notifications: ^18.0.1
+  timezone: ^0.10.0
+  flutter_timezone: ^3.0.1
+
+  # --- أخرى ---
+  intl: any
+  share_plus: ^10.1.0
+  package_info_plus: ^8.1.0
+  home_widget: ^0.7.0   # ويدجت "آية اليوم" على الشاشة الرئيسية (اختياري)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/
+    - assets/data/hadith/
+  # أضف خط Cairo (أو Tajawal) هنا بعد تحميله، ثم فعّل fontFamily في app_theme.dart
+  # fonts:
+  #   - family: Cairo
+  #     fonts:
+  #       - asset: assets/fonts/Cairo-Regular.ttf
+  #       - asset: assets/fonts/Cairo-Bold.ttf
+  #         weight: 700
