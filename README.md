@@ -14,3 +14,4 @@ flutter run --dart-define=SUPABASE_URL=... --dart-define=SUPABASE_ANON_KEY=...
 المتوقع: شاشة TODO فيها أزرار لكل الشاشات. اتبع «دليل التنفيذ» (PDF) مرحلة بمرحلة.
 
 > مجلدا android وios غير موجودين هنا: استخدم مجلداتك الحالية، أو شغّل `flutter create . --platforms=android,ios`.
+# awwab
