@@ -1,3 +1,5 @@
+import 'package:awwab/views/shell/shell_view.dart';
+import 'package:awwab/views/splash/splash_view.dart';
 import 'package:get/get.dart';
 import '../core/todo_page.dart';
 import 'app_routes.dart';
@@ -8,10 +10,12 @@ import 'app_routes.dart';
 ///        GetPage(name: AppRoutes.splash, page: () => const SplashView()),
 class AppPages {
   static final pages = <GetPage>[
-    GetPage(name: AppRoutes.splash, page: () => const TodoPage('Splash')),
-    GetPage(name: AppRoutes.onboarding, page: () => const TodoPage('Onboarding')),
-    GetPage(name: AppRoutes.permissions, page: () => const TodoPage('Permissions')),
-    GetPage(name: AppRoutes.shell, page: () => const TodoPage('Shell')),
+    GetPage(name: AppRoutes.splash, page: () => const SplashView()),
+    GetPage(
+        name: AppRoutes.onboarding, page: () => const TodoPage('Onboarding')),
+    GetPage(
+        name: AppRoutes.permissions, page: () => const TodoPage('Permissions')),
+    GetPage(name: AppRoutes.shell, page: () => const ShellView()),
     GetPage(name: AppRoutes.quran, page: () => const TodoPage('Quran')),
     GetPage(name: AppRoutes.hadith, page: () => const TodoPage('Hadith')),
     GetPage(name: AppRoutes.qibla, page: () => const TodoPage('Qibla')),

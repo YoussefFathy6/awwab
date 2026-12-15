@@ -1,6 +1,6 @@
 name: awwab
 description: أوّاب - تطبيق إسلامي بسيط لكل مسلم
-publish_to: 'none'
+publish_to: "none"
 version: 1.0.0+1
 
 environment:
@@ -46,7 +46,7 @@ dependencies:
   intl: any
   share_plus: ^10.1.0
   package_info_plus: ^8.1.0
-  home_widget: ^0.7.0   # ويدجت "آية اليوم" على الشاشة الرئيسية (اختياري)
+  home_widget: ^0.7.0 # ويدجت "آية اليوم" على الشاشة الرئيسية (اختياري)
 
 dev_dependencies:
   flutter_test:
@@ -59,9 +59,16 @@ flutter:
     - assets/data/
     - assets/data/hadith/
   # أضف خط Cairo (أو Tajawal) هنا بعد تحميله، ثم فعّل fontFamily في app_theme.dart
-  # fonts:
-  #   - family: Cairo
-  #     fonts:
-  #       - asset: assets/fonts/Cairo-Regular.ttf
-  #       - asset: assets/fonts/Cairo-Bold.ttf
-  #         weight: 700
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
+        - asset: assets/fonts/Cairo-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Cairo-Bold.ttf
+          weight: 700
+    - family: Amiri
+      fonts:
+        - asset: assets/fonts/Amiri-Regular.ttf
+        - asset: assets/fonts/Amiri-Bold.ttf
+          weight: 700

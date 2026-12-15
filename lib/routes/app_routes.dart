@@ -10,6 +10,7 @@ class AppRoutes {
   static const khatma = '/khatma';
   static const feedback = '/feedback';
   static const settings = '/settings';
+  static const adhkar = '/adhkar';
 
   /// لقائمة التنقل المؤقتة في TodoPage فقط (احذفها لاحقاً).
   static const all = <String, String>{
