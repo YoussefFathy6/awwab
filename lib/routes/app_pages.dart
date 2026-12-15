@@ -1,3 +1,4 @@
+import 'package:awwab/views/quran/quran_view.dart';
 import 'package:awwab/views/shell/shell_view.dart';
 import 'package:awwab/views/splash/splash_view.dart';
 import 'package:get/get.dart';
@@ -16,7 +17,7 @@ class AppPages {
     GetPage(
         name: AppRoutes.permissions, page: () => const TodoPage('Permissions')),
     GetPage(name: AppRoutes.shell, page: () => const ShellView()),
-    GetPage(name: AppRoutes.quran, page: () => const TodoPage('Quran')),
+    GetPage(name: AppRoutes.quran, page: () => const QuranView()),
     GetPage(name: AppRoutes.hadith, page: () => const TodoPage('Hadith')),
     GetPage(name: AppRoutes.qibla, page: () => const TodoPage('Qibla')),
     GetPage(name: AppRoutes.tasbeeh, page: () => const TodoPage('Tasbeeh')),

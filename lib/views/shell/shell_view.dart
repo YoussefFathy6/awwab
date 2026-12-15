@@ -7,6 +7,7 @@
 // TODO: اكتب هذا الملف بنفسك، ثم قارنه بالمرجع.
 import 'package:awwab/controllers/shell_controller.dart';
 import 'package:awwab/views/home/home_view.dart';
+import 'package:awwab/views/quran/quran_view.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
@@ -20,7 +21,7 @@ class ShellView extends GetView<ShellController> {
           body: SafeArea(
             child: IndexedStack(index: controller.index.value, children: const [
               HomeView(),
-              Center(child: Text('المصحف')),
+              QuranView(),
               Center(child: Text('الأذكار')),
               Center(child: Text('الصلاة')),
               Center(child: Text('المزيد')),

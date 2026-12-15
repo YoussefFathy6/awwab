@@ -1,3 +1,4 @@
+import 'package:awwab/controllers/home_controller.dart';
 import 'package:awwab/controllers/shell_controller.dart';
 import 'package:awwab/controllers/splash_controller.dart';
 import 'package:get/get.dart';
@@ -23,7 +24,7 @@ class InitialBinding extends Bindings {
     // Get.put(PrayerController(), permanent: true);        // المرحلة ٣
     Get.lazyPut(() => SplashController(), fenix: true); // المرحلة ١
     Get.lazyPut(() => ShellController(), fenix: true); // المرحلة ١
-    // Get.lazyPut(() => HomeController(), fenix: true);
+    Get.lazyPut(() => HomeController(), fenix: true);
     // Get.lazyPut(() => QiblaController(), fenix: true);   // المرحلة ٤
     // Get.lazyPut(() => TasbeehController(), fenix: true); // المرحلة ٤
     // Get.lazyPut(() => AdhkarController(), fenix: true);  // المرحلة ٥
