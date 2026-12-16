@@ -4,6 +4,8 @@
     <!-- ===== الصلاحيات ===== -->
     <!-- الإنترنت (Supabase + تحميل المصحف والتفاسير). مطلوبة لنسخة release -->
     <uses-permission android:name="android.permission.INTERNET"/>
+
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
     <!-- الموقع التقريبي لحساب مواعيد الصلاة والقبلة -->
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
     <!-- إشعارات الأذان -->

@@ -1,6 +1,10 @@
 import 'package:awwab/controllers/home_controller.dart';
+import 'package:awwab/controllers/prayer_controller.dart';
 import 'package:awwab/controllers/shell_controller.dart';
 import 'package:awwab/controllers/splash_controller.dart';
+import 'package:awwab/services/location_service.dart';
+import 'package:awwab/services/notification_service.dart';
+import 'package:awwab/services/prayer_calc_service.dart';
 import 'package:get/get.dart';
 import '../services/api_client.dart';
 import '../services/storage_service.dart';
@@ -15,13 +19,13 @@ class InitialBinding extends Bindings {
     Get.put(ApiClient(), permanent: true);
 
     // --- Services (المرحلة ٣ و٤) ---
-    // Get.put(LocationService(), permanent: true);
-    // Get.put(PrayerCalcService(), permanent: true);
-    // Get.putAsync(() => NotificationService().init(), permanent: true);
+    Get.put(LocationService(), permanent: true);
+    Get.put(PrayerCalcService(), permanent: true);
+    Get.putAsync(() => NotificationService().init(), permanent: true);
 
     // --- Controllers ---
     // Get.put(KhatmaController(), permanent: true);        // المرحلة ٧ (يراقب دورة حياة التطبيق)
-    // Get.put(PrayerController(), permanent: true);        // المرحلة ٣
+    Get.put(PrayerController(), permanent: true); // المرحلة ٣
     Get.lazyPut(() => SplashController(), fenix: true); // المرحلة ١
     Get.lazyPut(() => ShellController(), fenix: true); // المرحلة ١
     Get.lazyPut(() => HomeController(), fenix: true);
